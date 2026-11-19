@@ -311,6 +311,16 @@ img {
 	color: #27ae60;
 }
 
+.badge-award {
+	background: #fef5e7;
+	color: #d68910;
+}
+
+.card-venue .award {
+	color: #d68910;
+	font-weight: 600;
+}
+
 .badge-unavailable {
 	background: #f2f3f4;
 	color: #95a5a6;
